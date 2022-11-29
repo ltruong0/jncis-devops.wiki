@@ -30,12 +30,12 @@ https://www.juniper.net/us/en/training/certification/tracks/devops/jncis-devops.
 
 > Describe Python tools for automating Junos 
 
-- [ ] 4.1 PyEZ
-- [ ] 4.2 RPCs
+- [x] 4.1 PyEZ
+- [x] 4.2 RPCs
 - [ ] 4.3 PyEZ exception handling
 - [ ] 4.4 REST
 - [ ] 4.5 JSNAPy
-- [ ] 4.6 Jinja2
+- [x] 4.6 Jinja2
 
 ## 5.0 Automation Frameworks
 
